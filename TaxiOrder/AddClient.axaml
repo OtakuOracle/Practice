@@ -1,0 +1,35 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="TaxiOrder.AddClient"
+        x:CompileBindings="False"
+		Background="LightYellow"
+        Title="AddClient">
+	<DockPanel>
+		<StackPanel DockPanel.Dock="Top" Orientation="Horizontal" HorizontalAlignment="Center">
+			<TextBlock Text="Добавить клиента" HorizontalAlignment="Center"/>
+		</StackPanel>
+		<StackPanel Orientation="Vertical" VerticalAlignment="Center" Margin="5">
+			<TextBlock Text="Введите email" VerticalAlignment="Center" Margin="5" Width="200"/>
+			<TextBox x:Name="EmailBox" VerticalAlignment="Center" Margin="5" Width="200"/>
+			<TextBlock Text="Введите ФИО клиента" VerticalAlignment="Center" Margin="5" Width="200"/>
+			<TextBox x:Name="FioBox" VerticalAlignment="Center" Margin="5" Width="200"/>
+			<TextBlock Text="Введите адрес подачи" VerticalAlignment="Center" Margin="5" Width="200"/>
+			<TextBox x:Name="AddressBox" VerticalAlignment="Center" Margin="5" Width="200"/>
+			<TextBlock Text="Введите дату рождения" VerticalAlignment="Center" Margin="5" Width="200"/>
+			<TextBox x:Name="BirthdayBox" VerticalAlignment="Center" Margin="5" Width="200"/>
+			<TextBlock Text="Введите пароль" VerticalAlignment="Center" Margin="5" Width="200"/>
+			<TextBox x:Name="PasswordBox" VerticalAlignment="Center" Margin="5" Width="200"/>
+			<TextBlock Text="Введите код" VerticalAlignment="Center" Margin="5" Width="200"/>
+			<TextBox x:Name="ClientCodeBox" VerticalAlignment="Center" Margin="5" Width="200"/>
+			<TextBlock Text="Введите адрес прибытия" VerticalAlignment="Center" Margin="5" Width="200"/>
+			<TextBox x:Name="TargetBox" VerticalAlignment="Center" Margin="5" Width="200"/>
+			<Button Content="Добавить пользователя" HorizontalAlignment="Center" Margin="5" Width="200" Click="AddClient_OnClick"/>
+			<Button Content="Назад" HorizontalAlignment="Center" Margin="5" Width="200" Click="BackOnOrder"/>
+			<TextBlock Text="" x:Name="UserAdd" VerticalAlignment="Center" Margin="200" Width="200"/>
+			<TextBlock Text="" x:Name="UserNotAdd" VerticalAlignment="Center" Margin="200" Width="200"/>
+		</StackPanel>
+	</DockPanel>
+</Window>
