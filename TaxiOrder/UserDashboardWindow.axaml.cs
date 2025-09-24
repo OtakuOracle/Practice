@@ -42,21 +42,25 @@ namespace TaxiOrder
                     RoleTextBlock.Text = "Администратор";
                     HistoryButton.IsVisible = true;
                     CreateOrderButton.IsVisible = false;
+                    ViewingServicesButton.IsVisible = false;
                     break;
                 case 2:
                     RoleTextBlock.Text = "Клиент";
                     HistoryButton.IsVisible = false;
                     CreateOrderButton.IsVisible = false;
+                    ViewingServicesButton.IsVisible = true;
                     break;
                 case 1:
                     RoleTextBlock.Text = "Сотрудник";
                     HistoryButton.IsVisible = false;
                     CreateOrderButton.IsVisible = true;
+                    ViewingServicesButton.IsVisible = false;
                     break;
                 default:
                     RoleTextBlock.Text = "Неизвестная роль";
                     HistoryButton.IsVisible = false;
                     CreateOrderButton.IsVisible = false;
+                    ViewingServicesButton.IsVisible = false;
                     break;
             }
 
@@ -131,6 +135,11 @@ namespace TaxiOrder
         private void OnViewHistoryClick(object? sender, RoutedEventArgs e)
         {
             new History().ShowDialog(this);
+        }
+
+        private void ViewingServicesClick(object? sender, RoutedEventArgs e)
+        {
+            new ViewingServices().ShowDialog(this);
         }
 
         private void OnLogoutClick(object? sender, RoutedEventArgs e)

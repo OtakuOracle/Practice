@@ -1,0 +1,46 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TaxiOrder"
+        mc:Ignorable="d"
+        x:Class="TaxiOrder.ViewingServices"
+        x:CompileBindings="False"
+        Title="Услуги">
+	<DockPanel>
+		<ListBox x:Name="ServiceBox">
+			<ListBox.ItemsPanel>
+				<ItemsPanelTemplate>
+					<UniformGrid Columns="3"/>
+				</ItemsPanelTemplate>
+			</ListBox.ItemsPanel>
+			<ListBox.ItemTemplate>
+				<DataTemplate>
+					<Border
+						BorderBrush="Gray"
+						BorderThickness="1"
+						Padding="5">
+						<StackPanel HorizontalAlignment="Center">
+							<Image
+								Source="{Binding Logo}"
+								Width="100"
+								Height="100"/>
+							<TextBlock
+								TextAlignment="Center"/>
+							<TextBlock
+								Text="{Binding ServiceName}"
+								TextWrapping="Wrap"
+								TextAlignment="Center"/>
+							<TextBlock
+								Text="Цена за минуту: "
+								TextAlignment="Center"/>
+							<TextBlock
+								Text="{Binding PricePerMinute}"
+								TextAlignment="Center"/>
+						</StackPanel>
+					</Border>
+				</DataTemplate>
+			</ListBox.ItemTemplate>
+		</ListBox>
+	</DockPanel>
+</Window>
